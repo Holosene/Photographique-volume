@@ -1,3 +1,34 @@
+# Volume Photographique
+
+Seabed photographs by Nicolas Floc'h become volumes to sink into: seven images, from the coast out to the open sea.
+
+[![A seabed photograph rebuilt as a 3D Gaussian scene](https://raw.githubusercontent.com/holosene/Portfolio/main/public/media/photographique-volume/vignette.webp)](https://holosene.fr/portfolio/photographique-volume/)
+
+**Live:** [holosene.fr/portfolio/photographique-volume](https://holosene.fr/portfolio/photographique-volume/) · **Stack:** Three.js, SHARP, Spark (Gaussian splatting), Web Audio · **Year:** 2025-26
+
+## About
+
+Each photograph from Nicolas Floc'h's *Invisible* series (Calanques National Park, 2018-2020) is rebuilt as a 3D Gaussian scene by SHARP, then tinted with the real colour of the water that Floc'h recorded, depth by depth, in *La couleur de l'eau* (2020).
+
+Scrolling hollows the image out like an elastic membrane, then breaks it into cells; rising back to the surface moves on to the next photograph. A generative soundscape follows the dive.
+
+## Getting started
+
+A static site with no build step. Serve the folder locally:
+
+```bash
+python3 -m http.server 8000   # then open http://localhost:8000
+```
+
+## Credits
+
+Photographs: Nicolas Floc'h. Rendering and interaction: Johann Arata.
+
+---
+
+<details>
+<summary><strong>Version française</strong></summary>
+
 # Photographic Volume
 
 Expérience web immersive qui transforme des photographies en sculptures de particules 3D navigables, accompagnées d'un environnement sonore génératif qui réagit en temps réel à l'exploration.
@@ -273,3 +304,5 @@ Les images sont automatiquement redimensionnées et recadrées (cover sur deskto
 ## Licence
 
 Tous droits réservés. © Holosene
+
+</details>
