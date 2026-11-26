@@ -303,6 +303,11 @@ Les images sont automatiquement redimensionnées et recadrées (cover sur deskto
 
 ## Licence
 
-Tous droits réservés. © Holosene
+Code source : [MIT](LICENSE). Les médias (images, vidéo, son, captures 3D, polices, textes) n'en font pas partie : ils restent la propriété de Johann Arata ou de leurs auteurs, tous droits réservés.
 
 </details>
+
+
+## License
+
+Source code: [MIT](LICENSE). Media (images, video, audio, 3D captures, fonts, texts) are not covered and remain the property of Johann Arata or of their respective authors; all rights reserved.
